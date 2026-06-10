@@ -2,3 +2,4 @@ fp-info-cache
 mamba_V1-backups/*
 _autosave-*
 *.lck
+.history/*
